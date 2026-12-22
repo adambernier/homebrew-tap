@@ -1,28 +1,28 @@
 class AegisCi < Formula
   desc "Fast single-binary Rust security scanner for AI-era threats and 1-day CVEs"
   homepage "https://github.com/adambernier/aegis-ci"
-  version "0.8.3"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/adambernier/aegis-ci/releases/download/v0.8.3/aegis-ci-aarch64-apple-darwin.tar.gz"
-      sha256 "bbe81ef412214b2746ac3209d3992334fd733353d2a5faf694364923b73952e3"
+      url "https://github.com/adambernier/aegis-ci/releases/download/v0.9.0/aegis-ci-aarch64-apple-darwin.tar.gz"
+      sha256 "f139e2c859148e773e95e59ac84e5e3525956a51a66ebda27bead96ffed4dfec"
     end
     on_intel do
-      url "https://github.com/adambernier/aegis-ci/releases/download/v0.8.3/aegis-ci-x86_64-apple-darwin.tar.gz"
-      sha256 "759ff9b97f8955c0f06a1deced23aa801aabbf6da588ba3e0a5f0012eb5d37ae"
+      url "https://github.com/adambernier/aegis-ci/releases/download/v0.9.0/aegis-ci-x86_64-apple-darwin.tar.gz"
+      sha256 "a3e67cdf0d452d9e8efbfeafe1a386bab771f475d6da765439d1e634e6c81731"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/adambernier/aegis-ci/releases/download/v0.8.3/aegis-ci-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "62402d9b700800109dce8aa14e9e6927e25affe83cf3109be9b2c6d66df93eda"
+      url "https://github.com/adambernier/aegis-ci/releases/download/v0.9.0/aegis-ci-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "229c37068d31ea82964fea38f3b2bcee607def834d547166d0cdc2cb9fe049c3"
     end
     on_intel do
-      url "https://github.com/adambernier/aegis-ci/releases/download/v0.8.3/aegis-ci-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "102b977a7238155d696722f7379a0363a89bfe20d797e0457be6d3ce7c9f3bbf"
+      url "https://github.com/adambernier/aegis-ci/releases/download/v0.9.0/aegis-ci-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3922877de165e4357739a7e2e65bfa2a988f029d268b0f8435ad1488aa3a497d"
     end
   end
 
